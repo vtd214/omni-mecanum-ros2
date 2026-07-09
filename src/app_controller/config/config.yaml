@@ -1,6 +1,10 @@
 app_controller:
   ros__parameters:
-    serial_port: "/dev/ttyACM0"
+    serial_port: "/dev/ttyACM1"
     wheel_radius: 0.075
     wheel_base_x: 0.25
     wheel_base_y: 0.25
+
+    longitudinal_gain: 1.0
+    lateral_gain: 1.0
+    angular_gain: 1.0

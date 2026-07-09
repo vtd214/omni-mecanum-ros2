@@ -12,9 +12,13 @@
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
 
-
-  <depend>std_msgs</depend>
-  <depend>nav_msgs</depend>
+  #Package app_controller cần các thư viện này để build và chạy.
+  <depend>std_msgs</depend>           //Dùng message cơ bản như String, Float32, Int32, Bool
+  <depend>nav_msgs</depend>           //Dùng message navigation, ví dụ /odom kiểu Odometry
+  <depend>rclcpp</depend>             // Dùng để viết ROS2 node bằng C++
+  <depend>geometry_msgs</depend>      // Dùng message hình học, ví dụ /cmd_vel kiểu Twist
+  <depend>tf2</depend>                 // Xử lý tọa độ, góc quay, quaternion
+  <depend>tf2_ros</depend>                //Publish/listen transform giữa các frame, ví dụ odom -> base_link
 
 
   <export>
