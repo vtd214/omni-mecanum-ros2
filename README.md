@@ -48,7 +48,7 @@ ros2 run app_controller app_controller_node --ros-args \
 
 Feedback frames are also 11 bytes, with header `0xAB 0xCD`.
 
-This format differs from the one in [STM32_OMMI](https://github.com/vtd214/STM32_OMMI), so the two are not directly compatible.
+This format differs from the one in [stm32-mecanum-controller](https://github.com/vtd214/stm32-mecanum-controller), so the two are not directly compatible.
 
 ## License
 
